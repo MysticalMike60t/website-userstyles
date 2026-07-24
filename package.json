@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "sass -c --style=compressed --update --embed-sources --embed-source-map --no-trace --stop-on-error --charset",
     "watch": "node scripts/build.mjs -w",
+    "build": "sass -c --style=compressed --update --embed-sources --embed-source-map --no-trace --stop-on-error --charset",
     "build:deps": "node scripts/build.mjs",
-    "build:dist": "pnpm run build:deps && pnpm run build -- src:dist"
+    "build:dist": "node scripts/build.mjs -- src:dist"
   },
   "keywords": [],
   "author": "",

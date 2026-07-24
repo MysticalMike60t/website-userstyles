@@ -1,0 +1,522 @@
+html {
+  --pageBackground:                       #121212 !important;
+  --pageHeaderBackgroundColor:            #161616 !important;
+  --sidebarBackgroundColor:               #161616 !important;
+  --sidebarActiveBackgroundColor:         #161616 !important;
+  --toolbarBackgroundColor:               #161616 !important;
+  --toolbarMenuItemBackgroundColor:       #161616 !important;
+  --toolbarMenuItemHoverBackgroundColor:  #121212 !important;
+  --modalBackgroundColor:                 #161616 !important;
+  --modalBackdropBackgroundColor:         rgba(0, 0, 0, .65) !important;
+  --popoverBodyBackgroundColor:           #161616 !important;
+  --popoverTitleBackgroundColor:          #161616 !important;
+  --popoverArrowBorderColor:              #212121 !important;
+  --popoverShadowColor:                   rgba(0, 0, 0, .4) !important;
+  --cardBackgroundColor:                  #161616 !important;
+  --cardAlternateBackgroundColor:         #161616 !important;
+  --cardCenterBackgroundColor:            #161616 !important;
+  --cardShadowColor:                      #0d0d0d !important;
+  --calendarBackgroundColor:              #161616 !important;
+  --calendarTodayBackgroundColor:         #161616 !important;
+  --logEventsBackgroundColor:             #161616 !important;
+  --searchIconContainerBackgroundColor:   #161616 !important;
+  --tableRowHoverBackgroundColor:         rgba(255, 255, 255, .05) !important;
+  --pageFooterBackgroud:                  rgba(0, 0, 0, .25) !important;
+
+  --movieBackgroundColor:                 #161616 !important;
+  --addMovieBackgroundColor:              #161616 !important;
+  --seriesBackgroundColor:                #161616 !important;
+  --addSeriesBackgroundColor:             #161616 !important;
+  --artistBackgroundColor:                #161616 !important;
+  --addArtistBackgroundColor:             #161616 !important;
+  --authorBackgroundColor:                #161616 !important;
+  --addAuthorBackgroundColor:             #161616 !important;
+  --indexerBackgroundColor:               #161616 !important;
+
+  --textColor:                            #dadada !important;
+  --defaultColor:                         #dadada !important;
+  --sidebarColor:                         #dadada !important;
+  --toolbarColor:                         #dadada !important;
+  --toolbarLabelColor:                    #747474 !important;
+  --menuItemColor:                        #dadada !important;
+  --helpTextColor:                        #747474 !important;
+  --disabledColor:                        #747474 !important;
+  --dimColor:                             #3e3e3e !important;
+  --calendarTextDim:                      #dadada !important;
+  --calendarTextDimAlternate:             #dadada !important;
+
+  --themeBlue:                            #f2aaef !important;
+  --primaryColor:                         #f2aaef !important;
+  --selectedColor:                        #f2aaef !important;
+  --linkColor:                            #f2aaef !important;
+  --linkHoverColor:                       #b57db3 !important;
+  --defaultLinkHoverColor:                #f2aaef !important;
+  --menuItemHoverColor:                   #f2aaef !important;
+  --menuItemHoverBackgroundColor:         #313131 !important;
+  --toobarButtonHoverColor:               #f2aaef !important;
+  --toobarButtonSelectedColor:            #f2aaef !important;
+  --iconButtonHoverColor:                 #f2aaef !important;
+  --iconButtonHoverLightColor:            #f2aaef !important;
+  --iconButtonDisabledColor:              #4e4e4e !important;
+  --modalCloseButtonHoverColor:           #f2aaef !important;
+  --sliderAccentColor:                    #f2aaef !important;
+  --advancedFormLabelColor:               #b57db3 !important;
+
+  --borderColor:                          #333333 !important;
+  --inputBorderColor:                     #333333 !important;
+  --popoverTitleBorderColor:              #333333 !important;
+  --calendarBorderColor:                  #333333 !important;
+  --themeDarkColor:                       #333333 !important;
+  --themeLightColor:                      #333333 !important;
+  --scrollbarBackgroundColor:             #333333 !important;
+  --scrollbarHoverBackgroundColor:        #333333 !important;
+  --progressBarBackgroundColor:           #333333 !important;
+
+  --inputBackgroundColor:                 #1f1f1f !important;
+  --inputReadOnlyBackgroundColor:         #1a1a1a !important;
+  --inputHoverBackgroundColor:            rgba(255, 255, 255, .08) !important;
+  --inputSelectedBackgroundColor:         rgba(255, 255, 255, .05) !important;
+  --inputFocusBorderColor:                #f2aaef !important;
+  --inputFocusBoxShadowColor:             rgba(242, 170, 239, .3) !important;
+  --inputBoxShadowColor:                  transparent !important;
+  --disabledInputColor:                   #4e4e4e !important;
+  --disabledCheckInputColor:              #4e4e4e !important;
+
+  --defaultBackgroundColor:               #161616 !important;
+  --defaultBorderColor:                   #333333 !important;
+  --defaultHoverBackgroundColor:          #1f1f1f !important;
+  --defaultHoverBorderColor:              #363636 !important;
+  --defaultButtonTextColor:               #dadada !important;
+  --primaryBackgroundColor:               #f2aaef !important;
+  --primaryBorderColor:                   #f2aaef !important;
+  --primaryHoverBackgroundColor:          #b57db3 !important;
+  --primaryHoverBorderColor:              #b57db3 !important;
+
+  --inverseLabelColor:                    #3e3e3e !important;
+  --inverseLabelTextColor:                #dadada !important;
+  --disabledLabelColor:                   #4e4e4e !important;
+}
+
+[class*="PageToolbar-toolbar"],
+[class*="MenuContent-menuContent"],
+[class*="ModalContent-modalContent"],
+[class*="Popover-body"],
+[class*="Tooltip-tooltip"],
+[class*="Card-card"],
+[class*="Alert-alert"],
+[class*="FieldSet-fieldSet"],
+[class*="IndexPoster-content"],
+[class*="IndexOverview-content"] {
+  outline: 1px solid #3e3e3e !important;
+  border: none !important;
+  border-radius: 2px !important;
+}
+
+[class*="TextInput-input"],
+[class*="NumberInput-input"],
+[class*="TextArea-input"],
+[class*="EnhancedSelectInput-selectedValue"],
+[class*="PathInput-"] input,
+[class*="SearchInput-input"] {
+  outline: 1px solid #4e4e4e !important;
+  border: none !important;
+  border-radius: 2px !important;
+}
+
+[class*="Button-button"],
+[class*="SpinnerButton-button"] {
+  outline: 1px solid #4e4e4e !important;
+  border: none !important;
+  border-radius: 2px !important;
+}
+[class*="SpinnerButton-spinner"],
+[class*="SpinnerButton-label"],
+[class*="Button-label"],
+[class*="IconButton-button"],
+[class*="Link-link"] {
+  outline: none !important;
+}
+
+[class*="TextInput-input"]:focus,
+[class*="NumberInput-input"]:focus,
+[class*="TextArea-input"]:focus,
+[class*="SearchInput-input"]:focus,
+[class*="EnhancedSelectInput-selectedValue"]:focus {
+  outline: 1px solid #f2aaef !important;
+}
+
+[class*="CheckInput-"],
+[class*="CheckInput-"] *,
+[class*="Toggle-"],
+[class*="Toggle-"] * { outline: none !important; }
+
+[class*="Label-label"] { border-radius: 2px !important; }
+[class*="Label-outline"] {
+  outline: 1px solid currentColor !important;
+  border: none !important;
+  background-color: transparent !important;
+}
+
+[class*="PageSidebar-sidebar"] { border-right: 1px solid #3e3e3e !important; }
+[class*="PageHeader-header"]   { border-bottom: 1px solid #3e3e3e !important; }
+[class*="TableHeaderCell-headerCell"] { border-bottom: 1px solid #3e3e3e !important; }
+[class*="TableRow-row"], [class*="Row-row"] { border-bottom: 1px solid #262626 !important; }
+[class*="ModalHeader-modalHeader"] { border-bottom: 1px solid #3e3e3e !important; }
+[class*="ModalFooter-modalFooter"] { border-top: 1px solid #3e3e3e !important; }
+[class*="FieldSet-legend"] { border-bottom: 1px solid #3e3e3e !important; }
+[class*="ProgressBar-container"] { border-radius: 2px !important; }
+
+body { font-size: 12px !important; line-height: 1.35 !important; }
+
+[class*="PageHeader-header"] { height: 40px !important; padding: 0 6px !important; }
+[class*="PageHeader-logoContainer"],
+[class*="PageHeader-logoFull"] { height: 28px !important; }
+[class*="SearchInput-input"] { height: 26px !important; padding: 0 8px !important; }
+
+[class*="PageSidebar-sidebarContainer"] { width: 164px !important; flex: 0 0 164px !important; }
+[class*="PageSidebar-scroller"] { padding: 2px 0 !important; }
+[class*="PageSidebarItem-link"] { padding: 2px 8px !important; font-size: 12px !important; }
+[class*="PageSidebarItem-childLink"] { padding-left: 28px !important; }
+[class*="PageSidebarItem-iconContainer"] { width: 20px !important; }
+[class*="PageSidebarStatus-status"] { font-size: .85em !important; }
+
+[class*="PageContentBody-contentBody"],
+[class*="PageContentBody-innerContentBody"],
+[class*="Index-contentBodyContainer"],
+[class*="Index-pageContentBodyWrapper"] { padding: 4px !important; }
+
+[class*="PageToolbar-toolbar"] {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 3px 6px !important;
+  margin-bottom: 4px !important;
+  flex-wrap: wrap !important;
+  overflow: visible !important;
+}
+[class*="PageToolbarSection-sectionContainer"] {
+  min-width: 0 !important;
+  flex-shrink: 1 !important;
+  overflow: visible !important;
+}
+[class*="PageToolbarSection-section"] {
+  gap: 2px !important;
+  flex-wrap: wrap !important;
+  overflow: visible !important;
+}
+
+[class*="PageToolbarButton-toolbarButton"],
+[class*="MenuButton-menuButton"],
+[class*="ToolbarMenuButton-menuButton"] {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 3px 8px !important;
+  overflow: visible !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+[class*="PageToolbarButton-toolbarButton"],
+[class*="MenuButton-menuButton"] > div,
+[class*="ToolbarMenuButton-menuButton"] > div {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 6px !important;
+}
+[class*="PageToolbarButton-labelContainer"],
+[class*="ToolbarMenuButton-labelContainer"],
+[class*="PageToolbarButton-label"],
+[class*="ToolbarMenuButton-label"] {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  height: auto !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: nowrap !important;
+  font-size: 11px !important;
+}
+[class*="PageToolbarButton-toolbarButton"] svg,
+[class*="ToolbarMenuButton-menuButton"] svg { font-size: 14px !important; }
+[class*="PageToolbarSeparator-separator"] { margin: 0 4px !important; }
+
+[class*="TableHeaderCell-headerCell"],
+[class*="TableRowCell-cell"],
+[class*="Row-cell"] { padding: 2px 8px !important; line-height: 1.3 !important; }
+[class*="TableHeaderCell-headerCell"] {
+  font-size: 11px !important;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+[class*="TableRow-row"], [class*="Row-row"] { height: auto !important; }
+
+[class*="FieldSet-fieldSet"] { margin-bottom: 12px !important; padding: 8px !important; }
+[class*="FieldSet-legend"] { font-size: 15px !important; margin-bottom: 6px !important; padding-bottom: 4px !important; }
+[class*="FormGroup-group"] { padding: 3px 0 !important; margin: 0 !important; }
+[class*="FormLabel-label"] { padding-top: 4px !important; }
+[class*="FormInputHelpText-helpText"] { margin-top: 2px !important; font-size: 11px !important; }
+[class*="TextInput-input"],
+[class*="NumberInput-input"],
+[class*="EnhancedSelectInput-selectedValue"] {
+  padding: 4px 8px !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+[class*="Button-button"],
+[class*="SpinnerButton-button"] {
+  padding: 4px 10px !important;
+  min-height: 0 !important;
+  height: auto !important;
+  font-size: 12px !important;
+}
+[class*="IconButton-button"] { padding: 2px 4px !important; }
+
+[class*="Label-label"] { padding: 1px 5px !important; font-size: 11px !important; line-height: 1.4 !important; }
+[class*="Alert-alert"] { padding: 6px 10px !important; margin-bottom: 6px !important; }
+[class*="ProgressBar-container"] { height: 13px !important; }
+
+[class*="IndexOverview-container"],
+[class*="IndexOverview-content"] { padding: 4px !important; }
+
+[class*="ModalHeader-modalHeader"] { padding: 8px 12px !important; font-size: 15px !important; }
+[class*="ModalBody-modalScroller"],
+[class*="ModalBody-innerModalBody"],
+[class*="ModalBody-modalBody"] { padding: 10px 12px !important; }
+[class*="ModalFooter-modalFooter"] { padding: 6px 12px !important; }
+
+[class*="MenuContent-menuContent"] { padding: 2px 0 !important; }
+[class*="MenuItem-menuItem"],
+[class*="SelectedMenuItem-"] { padding: 3px 10px !important; }
+
+[class*="SeriesDetailsSeason-header"] { padding: 3px 8px !important; }
+[class*="EpisodeRow-"] [class*="cell"],
+[class*="TrackRow-"] [class*="cell"] { padding: 2px 8px !important; }
+
+* { scrollbar-width: thin; scrollbar-color: #3e3e3e transparent; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #3e3e3e; border-radius: 2px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Overrides */
+#root {
+    margin-top: -4px !important;
+}
+.PageHeader-right-e8LU4 {
+    max-height: 100% !important;
+}
+.PageHeader-right-e8LU4 > * {
+    max-height: 100%;
+    line-height: 1.5em !important;
+}
+.PageHeader-right-e8LU4 > div > div {
+    max-height: 100%;
+}
+.PageToolbar-toolbar-YMl38 {
+    overflow: hidden !important;
+    scrollbar-width: none !important;
+    border: none !important;
+    border-color: transparent !important;
+    border-style: none !important;
+    border-bottom-color: transparent !important;
+    border-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    line-height: 1.5em !important;
+    border-image-repeat: unset !important;
+    border-image-width: 0 !important;
+}
+.PageToolbarSeparator-separator-N1WHF {
+    display: none !important;
+}
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk,
+.PageToolbarSection-sectionContainer-dcxFs {
+    line-height: 1.5em !important;
+    overflow: hidden !important;
+    row-gap: 0 !important;
+    scrollbar-color: auto !important;
+    scrollbar-width: none !important;
+}
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk *::after,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk *::before {
+    display: none !important;
+}
+.Menu-menu-Uz3_0,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.5em !important;
+    padding: 4px 8px !important;
+    height: fit-content;
+    overflow: hidden;
+}
+.Menu-menu-Uz3_0 > button,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk > div > div {
+    padding: 0 !important;
+}
+.AdvancedSettingsButton-indicatorContainer-OGWLx,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk > div .ToolbarMenuButton-indicatorContainer-pM1GQ {
+    position: relative;
+    top: unset;
+    left: unset;
+    right: unset;
+}
+.FilterMenu-filterMenu-vFvai.Menu-menu-Uz3_0 > button {
+    min-width: fit-content !important;
+}
+/*
+.MovieIndex-contentBodyContainer-lgyX0 > div > div > div {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px !important;
+    height: fit-content !important;
+    width: 100% !important;
+    justify-content: center;
+}
+*/
+.MovieIndex-contentBodyContainer-lgyX0 > div > div > div > div {
+    /* flex: 1; */
+    padding: 4px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    height: fit-content !important;
+    /*
+    position: relative !important;
+    left: unset !important;
+    top: unset !important;
+    */
+}
+
+.PageToolbarSection-section-hL6TV:not(.PageToolbarSection-right-w45zk) .PageToolbarButton-toolbarButton-j8a_b,
+.PageToolbarSection-section-hL6TV:not(.PageToolbarSection-right-w45zk) .AdvancedSettingsButton-button-CzL_3,
+.InteractiveSearch-filterMenuContainer-fP7Zp .FilterMenu-filterMenu-vFvai {
+    background: #212121 !important;
+    background-color: #212121 !important;
+    padding: 4px 8px !important;
+    outline: 1px solid #333333 !important;
+    border-radius: 2px !important;
+    margin-left: 4px;
+    margin-right: 4px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: row !important;
+}
+
+.PageToolbarSection-section-hL6TV:not(.PageToolbarSection-right-w45zk) .AdvancedSettingsButton-button-CzL_3 > svg,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk .ToolbarMenuButton-menuButton-U1XFl > div > svg {
+    order: 1 !important;
+}
+.PageToolbarSection-section-hL6TV:not(.PageToolbarSection-right-w45zk) .AdvancedSettingsButton-button-CzL_3 > div,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk .ToolbarMenuButton-menuButton-U1XFl > div > div {
+    order: 2 !important;
+}
+.PageToolbarSection-section-hL6TV:not(.PageToolbarSection-right-w45zk) .AdvancedSettingsButton-button-CzL_3 > span,
+.PageToolbarSection-section-hL6TV.PageToolbarSection-right-w45zk .ToolbarMenuButton-menuButton-U1XFl > div > span {
+    order: 3 !important;
+}
+.ModalContent-closeButton-GYCdL {
+    width: fit-content !important;
+    height: fit-content !important;
+    line-height: unset !important;
+    top: 10px;
+    right: 10px;
+}
+.MenuContent-scroller-n5RM_ > .MenuItemSeparator-separator-umWCF {
+    height: 1px !important;
+    background-color: #333333 !important;
+}
+.MenuContent-scroller-n5RM_ > .MenuItemSeparator-separator-umWCF:last-of-type {
+    height: 2px !important;
+    background-color: #333333 !important;
+}
+.Label-primary-oG9By, .Label-info-QWFsu, .Label-warning-UhdwP {
+    color: #212121;
+}
+.PageToolbarSection-sectionContainer-dcxFs {
+    overflow: hidden !important;
+}
+.MenuContent-menuContent-_1J_h {
+    outline: none !important;
+    background: none !important;
+    border-radius: 0 !important;
+}
+.MenuContent-scroller-n5RM_ {
+    outline: 1px solid #333333 !important;
+    background: #161616 !important;
+    border-radius: 2px !important;
+}
+.MovieIndexPoster-content-EcQfG {
+    background: rgb(22, 22, 22) !important;
+    position: relative !important;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    height: 100% !important;
+    width: 100% !important;
+    padding: 4px 8px;
+    background-color: rgb(33, 33, 33);
+    padding-top: 8px !important;
+}
+.MovieIndexPoster-content-EcQfG .MovieIndexPoster-link-tskJp {
+    background: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.MovieIndexPoster-content-EcQfG .MovieIndexPoster-link-tskJp img {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: auto;
+}
+.Tooltip-tooltipContainer-gDO7_:has(.Tooltip-arrowDisabled-TxV9g) {
+    outline: none !important;
+}
+.MovieIndexProgressBar-progress-ux7Iv.ProgressBar-container-VCeFi {
+    height: 16px !important;
+    width: 100% !important;
+    position: relative !important;
+}
+.MovieIndexProgressBar-progress-ux7Iv.ProgressBar-container-VCeFi > .ProgressBar-backTextContainer-RT0yM,
+.MovieIndexProgressBar-progress-ux7Iv.ProgressBar-container-VCeFi > .ProgressBar-frontTextContainer-zt7hp,
+.MovieIndexProgressBar-progress-ux7Iv.ProgressBar-container-VCeFi .ProgressBar-frontTextContainer-zt7hp {
+    height: fit-content !important;
+    width: 100% !important;
+}
+
+.MovieIndexProgressBar-progress-ux7Iv.ProgressBar-container-VCeFi .ProgressBar-frontText-hTZfF {
+    width: 100% !important;
+    height: 100% !important;
+}
+.MovieIndexPoster-controls-wC0zX {
+    padding: 0 !important;
+    border-radius: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+}
+.MovieIndexPoster-content-EcQfG > div:not(:has(span img)) {
+    flex-basis: 100%;
+}
+.MovieIndexPoster-content-EcQfG > div:has(span img) {
+    flex-basis: 45%;
+}
+.MovieIndexPoster-title-jXLGH:nth-child(3) {
+    font-weight: 900;
+    font-size: 1.1em;
+}
