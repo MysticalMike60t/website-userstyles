@@ -1,0 +1,124 @@
+@use "butter:theme" as t;
+@use "butter:alignment" as *;
+@use "butter:spacing" as *;
+@use "butter:font-styling" as *;
+@use "butter:element-styles" as es;
+
+$contrast: 1;
+
+body {
+    @include flex-list-center;
+    @include padding(default, 1);
+    background-color: t.$bg;
+    color: t.$txt;
+    margin: 0 !important;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    &> {
+        $m: clamp(2rem, 80vw, 800px);
+        *:not(pre) {
+            @include margin-sides($m);
+            flex: min-content;
+            max-width: $m;
+            min-width: $m;
+        }
+        pre {
+            @include margin-sides(0);
+        }
+        h1, h2 {
+            @include seperator(default, after, 2px, t.$b-1, 0.5em);
+            width: max(100%, 200px);
+            position: relative;
+        }
+        pre:first-of-type {
+            @include padding(default, 2);
+            @include margin-sides($m);
+            @include seperator(default, before, 2px, t.$b-1, 0.5em);
+            @include seperator(default, after, 2px, t.$b-1, 0.5em);
+            position: relative;
+            margin-top: clamp(16px, 4rem, 64px);
+            background-color: t.$a-m;
+            width: 100%;
+            max-width: $m;
+            text-align: center;
+            .headline {
+                font-size: 1rem;
+                i {
+                    font-size: 0.8rem;
+                }
+            }
+        }
+    }
+}
+
+a {
+    color: t.$a !important;
+    &:hover {
+        color: darken(t.$a, 20%) !important;
+        background: unset !important;
+        background-color: unset !important;
+    }
+}
+
+h1 {
+    font-size: $fs-xl;
+    color: darken(t.$txt, clamp(10%, 20% * $contrast, 60%));
+}
+
+h2 {
+    font-size: $fs-l;
+    color: darken(t.$txt, clamp(20%, 40% * $contrast, 80%));
+}
+
+i, strong {
+    color: darken(t.$txt, clamp(20%, 40% * $contrast, 80%));
+}
+
+b {
+    color: t.$a-d;
+}
+
+input {
+    @include padding(horizontal, 2);
+    @include es.surface(default, 2);
+    @include es.surface-outline(default, t.$b-2);
+    border: none;
+    background-color: t.$s-2;
+    color: t.$txt;
+    &::placeholder,
+    &::-moz-placeholder,
+    &::-ms-input-placeholder,
+    &::-webkit-input-placeholder {
+        color: darken(t.$txt, clamp(20%, 40% * $contrast, 80%));
+    }
+}
+input[type="submit"] {
+    cursor: pointer;
+    &:hover {
+        background-color: darken(t.$s-2, 1%) !important;
+    }
+}
+
+.nav-bar, .footer {
+    @include padding(horizontal, 2);
+    @include es.surface(default, 1);
+    @include es.surface-outline;
+}
+
+.nav-end, .start-footer, .end-footer, .end-man-text, hr {
+    margin-top: 0.5rem !important;
+    border-color: t.$b-1 !important;
+}
+
+.sec-table {
+    @include padding(default, 1);
+    @include es.surface(default, 1);
+    @include es.surface-outline;
+    background: t.$s-1;
+    tbody {
+        tr {
+            @include padding(default, 1);
+        }
+    }
+}

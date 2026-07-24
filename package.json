@@ -1,0 +1,28 @@
+{
+  "name": "website-userstyles",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass -c --style=compressed --update --embed-sources --embed-source-map --no-trace --stop-on-error --charset",
+    "watch": "node scripts/build.mjs -w",
+    "build:deps": "node scripts/build.mjs",
+    "build:dist": "pnpm run build:deps && pnpm run build -- src:dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.16.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "chokidar": "^5.0.0",
+    "prettier": "^3.9.6",
+    "sass": "^1.101.6"
+  }
+}

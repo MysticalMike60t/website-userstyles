@@ -1,0 +1,22 @@
+@use 'sass:map';
+@use "butter:theme" as t;
+
+$br: 2px;
+
+@mixin surface($type: default, $level: 1) {
+    $colors: (1: t.$s-1, 2: t.$s-2);
+    $surface: initial;
+    @if ($type == default) {
+        $surface: map.get($colors, $level);
+    }
+    background-color: $surface !important;
+    border-radius: $br;
+}
+
+@mixin surface-outline($type: default, $color: t.$b-1) {
+    $outline: initial;
+    @if ($type == default) {
+        $outline: 1px solid $color;
+    }
+    outline: $outline !important;
+}

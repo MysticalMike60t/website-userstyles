@@ -1,0 +1,53 @@
+@use "butter:theme" as t;
+
+$p-s: 4px;
+$p-m: $p-s * 2;
+$p-l: $p-m * 2;
+$p-xl: $p-l * 2;
+
+@mixin padding($type: default, $scale: 1) {
+    @debug "Calculating padding (type: #{$type}) with scale of: #{$scale}";
+    $padding-x: $p-s;
+    $padding-y: $p-s;
+    @if ($type == default) {
+        $padding-y: $padding-y * $scale;
+        $padding-x: $padding-x * $scale;
+    } @else if ($type == horizontal) {
+        $padding-y: $padding-y * $scale;
+        $padding-x: ($padding-x * 2) * $scale;
+    }
+    padding: $padding-y $padding-x !important;
+    padding-top: $padding-y !important;
+    padding-bottom: $padding-y !important;
+    padding-left: $padding-x !important;
+    padding-right: $padding-x !important;
+}
+
+@mixin seperator($type: default, $position: after, $height: 2px, $color: t.$d1, $gap: $height) {
+    @if ($type == default) {
+        @if ($position != after and $position != before) {
+            @error "Incorrect position: #{$position}. Has to be one of {after|before}"
+        }
+        &::#{$position} {
+            content: "";
+            width: 100%;
+            height: $height;
+            left: 0;
+            @if ($position == after) {
+                bottom: $gap * -1;
+            } @else {
+                top: $gap * -1;
+            }
+            background-color: $color;
+            position: absolute;
+        }
+    } @else {
+        @error "Incorrect type: #{$type}"
+    }
+}
+
+@mixin margin-sides($size: 8px) {
+    @debug "Setting side margins to: #{$size}";
+    margin-left: $size;
+    margin-right: $size;
+}
